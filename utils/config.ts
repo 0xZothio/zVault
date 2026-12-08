@@ -23,9 +23,12 @@ export class Config {
 
     static update(chainId: number, updates: Partial<NetworkConfig>): void {
         const configs = this.loadAll()
+        const defined = Object.fromEntries(
+            Object.entries(updates).filter(([, value]) => value !== undefined)
+        )
         configs[chainId] = {
             ...configs[chainId],
-            ...updates
+            ...defined
         }
 
         fs.writeFileSync(this.configPath, JSON.stringify(configs, null, 2))
