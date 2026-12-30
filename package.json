@@ -23,7 +23,9 @@
     "deploy:all": "hardhat deploy --tags Complete",
     "deploy:mag7": "hardhat deploy --tags MAG7Complete",
     "deploy:mag7:hardhat": "hardhat deploy --tags MAG7Complete --network hardhat",
-    "deploy:mag7:base": "hardhat deploy --tags MAG7Complete --network base"
+    "deploy:mag7:base": "hardhat deploy --tags MAG7Complete --network base",
+    "deploy:morpho-oracle": "hardhat deploy --tags zOPALMorphoOracle",
+    "deploy:morpho-oracle:base": "hardhat deploy --tags zOPALMorphoOracle --network base"
   },
   "keywords": [],
   "author": "",
